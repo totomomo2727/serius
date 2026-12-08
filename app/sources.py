@@ -73,7 +73,6 @@ TIER_ONE = {
     "kalzumeus.com",
     "blog.samaltman.com",
     "mrmoneymustache.com",
-    "acquired.fm",
     # primary texts, scholarship and reference works
     "plato.stanford.edu",
     "iep.utm.edu",
@@ -116,6 +115,7 @@ TIER_TWO = {
     "belfercenter.org",
     "cfr.org",
     "freakonomics.com",
+    "acquired.fm",
 }
 
 
