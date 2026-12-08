@@ -94,6 +94,7 @@
     "format": "essay",
     "topic": "business",
     "interests": [
+      "making-money",
       "investing"
     ],
     "depth": "accessible",
@@ -114,6 +115,7 @@
     "format": "article",
     "topic": "business",
     "interests": [
+      "making-money",
       "investing",
       "stock-market"
     ],
@@ -219,6 +221,7 @@
     "format": "essay",
     "topic": "business",
     "interests": [
+      "making-money",
       "business-strategy",
       "economics"
     ],
@@ -240,6 +243,7 @@
     "format": "podcast",
     "topic": "business",
     "interests": [
+      "making-money",
       "stock-market",
       "investing"
     ],
@@ -355,6 +359,135 @@
     "source_tier": 1,
     "thumbnail": "biz-bernanke-nobel-lecture.jpg",
     "thumbnail_source": "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/lecture/",
+    "thumbnail_kind": "image"
+  },
+  {
+    "id": "biz-patio11-salary-negotiation",
+    "title": "Salary Negotiation: Make More Money, Be More Valued",
+    "creator": "Patrick McKenzie",
+    "publication": "Kalzumeus Software (2012)",
+    "url": "https://www.kalzumeus.com/2012/01/23/salary-negotiation/",
+    "format": "essay",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "business-strategy"
+    ],
+    "depth": "accessible",
+    "duration_minutes": 25,
+    "verified_on": "2026-12-08",
+    "summary": "McKenzie makes a simple case that most smart people ignore: a five-minute negotiation when you take a job routinely pays more than years of extra effort after you start. He walks through how hiring budgets actually work, why companies expect experienced candidates to negotiate, and the exact sentences to use instead of naming a number first. Even if you never change jobs, it permanently reframes how work is priced.",
+    "headline": "Five minutes that beat years of raises",
+    "thumbnail": "biz-patio11-salary-negotiation.jpg",
+    "thumbnail_source": "https://www.kalzumeus.com/2012/01/23/salary-negotiation/",
+    "thumbnail_kind": "page"
+  },
+  {
+    "id": "biz-altman-how-to-be-successful",
+    "title": "How To Be Successful",
+    "creator": "Sam Altman",
+    "publication": "Sam Altman's blog (2019)",
+    "url": "https://blog.samaltman.com/how-to-be-successful",
+    "format": "essay",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "business-strategy"
+    ],
+    "depth": "accessible",
+    "duration_minutes": 10,
+    "verified_on": "2026-12-08",
+    "summary": "Thirteen blunt principles distilled from watching thousands of founders and operators build wealth. Altman's sharpest point is that you almost never get rich selling your time linearly; real financial upside comes from owning equity in things that compound quickly, picking hard problems with tailwinds, and becoming genuinely hard to compete with. Short enough to read over coffee, and concrete enough to audit your own career against.",
+    "headline": "Why owning equity beats selling time",
+    "thumbnail": "biz-altman-how-to-be-successful.jpg",
+    "thumbnail_source": "https://blog.samaltman.com/how-to-be-successful",
+    "thumbnail_kind": "page"
+  },
+  {
+    "id": "biz-munger-worldly-wisdom",
+    "title": "A Lesson on Elementary, Worldly Wisdom As It Relates To Investment Management & Business",
+    "creator": "Charlie Munger",
+    "publication": "USC Business School talk (1994), Farnam Street",
+    "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+    "format": "essay",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "investing",
+      "business-strategy"
+    ],
+    "depth": "deep",
+    "duration_minutes": 35,
+    "verified_on": "2026-12-08",
+    "summary": "In his most famous lecture, Munger explains why people who make serious money over decades rarely rely on one discipline. Instead they build a latticework of big ideas from economics, psychology, mathematics and engineering—scale advantages, incentives, compounding, and competitive moats—and wait patiently for mispriced bets. Read it as a field guide for spotting durable businesses before the crowd agrees on them.",
+    "headline": "Munger's latticework for spotting durable wealth",
+    "thumbnail": "biz-munger-worldly-wisdom.jpg",
+    "thumbnail_source": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+    "thumbnail_kind": "image"
+  },
+  {
+    "id": "biz-mmm-early-retirement-math",
+    "title": "The Shockingly Simple Math Behind Early Retirement",
+    "creator": "Pete Adeney (Mr. Money Mustache)",
+    "publication": "Mr. Money Mustache (2012)",
+    "url": "https://www.mrmoneymustache.com/2012/01/13/the-shockingly-simple-math-behind-early-retirement/",
+    "format": "article",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "investing"
+    ],
+    "depth": "accessible",
+    "duration_minutes": 7,
+    "verified_on": "2026-12-08",
+    "summary": "One short table does the heavy lifting: the number of years until your investments can cover your life depends almost entirely on your savings rate, not your salary alone. Cutting recurring spending works twice—it grows the amount you invest each month and shrinks the nest egg you need forever. A brisk, unsentimental look at how ordinary earners turn income into permanent freedom.",
+    "headline": "The one ratio that buys back your time",
+    "thumbnail": "biz-mmm-early-retirement-math.jpg",
+    "thumbnail_source": "https://www.mrmoneymustache.com/2012/01/13/the-shockingly-simple-math-behind-early-retirement/",
+    "thumbnail_kind": "page"
+  },
+  {
+    "id": "biz-naval-how-to-get-rich",
+    "title": "How to Get Rich",
+    "creator": "Naval Ravikant",
+    "publication": "Naval, YouTube (2019)",
+    "url": "https://www.youtube.com/watch?v=1-TZqOsVCNM",
+    "format": "video",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "business-strategy"
+    ],
+    "depth": "accessible",
+    "duration_minutes": 215,
+    "verified_on": "2026-12-08",
+    "source_tier": 1,
+    "summary": "Naval unpacks his viral tweetstorm into a coherent playbook for wealth creation: seek assets that earn while you sleep rather than status games, build specific knowledge that cannot be trained in a classroom, and multiply it with permissionless leverage like code and media. Even watching the first twenty minutes gives you a clear vocabulary for separating busywork from real economic leverage.",
+    "headline": "Specific knowledge and permissionless leverage",
+    "thumbnail": "biz-naval-how-to-get-rich.jpg",
+    "thumbnail_source": "https://www.youtube.com/watch?v=1-TZqOsVCNM",
+    "thumbnail_kind": "image"
+  },
+  {
+    "id": "biz-acquired-costco",
+    "title": "Costco",
+    "creator": "Ben Gilbert and David Rosenthal",
+    "publication": "Acquired (2023)",
+    "url": "https://www.acquired.fm/episodes/costco",
+    "format": "podcast",
+    "topic": "business",
+    "interests": [
+      "making-money",
+      "business-strategy",
+      "investing"
+    ],
+    "depth": "deep",
+    "duration_minutes": 180,
+    "verified_on": "2026-12-08",
+    "summary": "How does a retailer voluntarily cap its gross margin at fourteen percent and still become one of the great compounding money machines of the past forty years? Gilbert and Rosenthal trace Costco's business model from Sol Price's warehouse clubs to Kirkland Signature, showing how nearly all net profit flows from membership renewals—and why refusing to squeeze customers built a moat rivals cannot copy.",
+    "headline": "The 14% margin cap that prints money",
+    "thumbnail": "biz-acquired-costco.jpg",
+    "thumbnail_source": "https://www.acquired.fm/episodes/costco",
     "thumbnail_kind": "image"
   }
 ]

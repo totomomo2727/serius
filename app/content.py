@@ -145,6 +145,7 @@ TOPICS: tuple[Topic, ...] = (
         "Business & finance",
         "Markets, money, and how companies actually make it.",
         (
+            Interest("making-money", "Making money"),
             Interest("stock-market", "The stock market"),
             Interest("investing", "Investing"),
             Interest("economics", "Economics"),
