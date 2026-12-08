@@ -70,6 +70,9 @@ TIER_ONE = {
     "ofdollarsanddata.com",
     "oaktreecapital.com",
     "berkshirehathaway.com",
+    "kalzumeus.com",
+    "blog.samaltman.com",
+    "mrmoneymustache.com",
     # primary texts, scholarship and reference works
     "plato.stanford.edu",
     "iep.utm.edu",
@@ -112,6 +115,7 @@ TIER_TWO = {
     "belfercenter.org",
     "cfr.org",
     "freakonomics.com",
+    "acquired.fm",
 }
 
 

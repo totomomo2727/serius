@@ -44,6 +44,7 @@ PROFILE_MATRIX: list[tuple[str, dict]] = [
     ("politics-geopolitics", {"topics": ["politics"], "interests": ["geopolitics"], "depth": "mix"}),
     ("politics-policy", {"topics": ["politics"], "interests": ["public-policy"], "depth": "deep"}),
     ("business-markets", {"topics": ["business"], "interests": ["stock-market"], "depth": "mix"}),
+    ("business-making-money", {"topics": ["business"], "interests": ["making-money"], "depth": "accessible"}),
     (
         "business-strategy",
         {"topics": ["business"], "interests": ["business-strategy"], "depth": "accessible"},
